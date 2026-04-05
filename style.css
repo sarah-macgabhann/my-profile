@@ -1,0 +1,118 @@
+/* Colors and fonts */
+
+body {
+  background-color: rgb(248, 242, 244);
+  color: rgb(70, 60, 65);
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+h1 {
+  color: rgb(120, 80, 95);
+  font-family: Georgia, serif;
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+h2 {
+  color: rgb(160, 110, 130);
+  font-family: "Palatino Linotype", serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+a {
+  color: rgb(180, 120, 145);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: rgb(120, 80, 95);
+}
+
+p {
+  margin: 20px 0;
+}
+
+strong {
+  font-weight: 700;
+  color: rgb(120, 80, 95);
+}
+
+/* Custom design with class (99% of your design) */
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: 600px;
+  }
+}
+
+@media (max-width: 500px) {
+  .container {
+    width: 400px;
+  }
+}
+
+.card-white {
+  background-color: white;
+  padding: 30px;
+  margin: 20px 0;
+  box-shadow: 0 10px 30px rgba(120, 80, 95, 0.08);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.img-circle {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline li {
+  display: inline;
+  padding: 0 10px;
+}
+
+.btn-pink {
+  background-color: rgb(180, 120, 145);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.btn-pink:hover {
+  background-color: rgb(120, 80, 95);
+  color: white;
+}
+
+.list-inline i {
+  font-size: 50px;
+  color: rgb(180, 120, 145);
+}
+
+.list-inline i:hover {
+  color: rgb(120, 80, 95);
+}
+
+/* Design adjustments (1% remaining) */
+#introduction p {
+  margin-bottom: 40px;
+}
